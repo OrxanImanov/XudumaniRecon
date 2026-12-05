@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 XudumaniRecon - Pure Passive Bug Bounty Reconnaissance Tool
-Author: ORXAN.IMANOW | https://github.com/orxanimanow/xudumanirecon
+Author: ORXAN.IMANOW | https://github.com/OrxanImanov/XudumaniRecon
 ====================================================================
 
 100% PASSIVE RECONNAISSANCE:
