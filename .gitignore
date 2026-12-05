@@ -4,7 +4,7 @@ __pycache__/
 venv/
 .venv/
 env/
-xudumanirecon_output/
+XudumaniRecon_output/
 *.log
 .DS_Store
 .vscode/
