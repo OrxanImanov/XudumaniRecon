@@ -1,3 +1,11 @@
+## Legal Disclaimer
+
+**XudumaniRecon** is developed strictly for **educational purposes, authorized penetration testing, and legitimate bug bounty programs**.
+
+- **Authorization Required:** You must obtain explicit, written permission from the target system owner before conducting any reconnaissance or security assessment.
+- **Passive Nature & Compliance:** Although this tool relies exclusively on public third-party intelligence sources and generates zero direct traffic to the target, collecting or processing data about certain organizations or infrastructure may still be subject to local laws, program scopes, and third-party API Terms of Service.
+- **No Liability:** The author (**OrxanImanov**) assumes no responsibility and shall not be held liable for any misuse, unauthorized access, legal consequences, or damages resulting from the use of this software. Use this tool at your own risk and in full compliance with all applicable laws.
+
 # XudumaniRecon
 
 **100% Passive Bug Bounty Reconnaissance Tool** — Zero direct packets sent to the target.
@@ -39,11 +47,3 @@ git clone https://github.com/OrxanImanov/XudumaniRecon.git
 cd XudumaniRecon
 pip install -r requirements.txt
 ```
-
-## Legal Disclaimer
-
-**XudumaniRecon** is developed strictly for **educational purposes, authorized penetration testing, and legitimate bug bounty programs**.
-
-- **Authorization Required:** You must obtain explicit, written permission from the target system owner before conducting any reconnaissance or security assessment.
-- **Passive Nature & Compliance:** Although this tool relies exclusively on public third-party intelligence sources and generates zero direct traffic to the target, collecting or processing data about certain organizations or infrastructure may still be subject to local laws, program scopes, and third-party API Terms of Service.
-- **No Liability:** The author (**OrxanImanov**) assumes no responsibility and shall not be held liable for any misuse, unauthorized access, legal consequences, or damages resulting from the use of this software. Use this tool at your own risk and in full compliance with all applicable laws.
