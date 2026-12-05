@@ -1876,9 +1876,9 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--no-dorks", action="store_true", help="Skip Google Dork generation")
     parser.add_argument(
         "--output-dir",
-        default="xudumanirecon_output",
+        default="XudumaniRecon_output",
         metavar="PATH",
-        help="Output directory (default: xudumanirecon_output)",
+        help="Output directory (default: XudumaniRecon_output)",
     )
     parser.add_argument("--verbose", action="store_true", help="Enable verbose debug output")
     parser.add_argument("--reset-skiplist", action="store_true", help="Reset cached 403/429 source skiplist")
